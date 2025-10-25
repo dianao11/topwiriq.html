@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>ELEKTRON SOLIQ XIZMATLARI</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fa;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #004c7d;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 20px;
+        }
+        .container {
+            width: 80%;
+            margin: 20px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 5px gray;
+        }
+        h2 {
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+        .form-group {
+            margin-bottom: 12px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input, select {
+            width: 100%;
+            padding: 7px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+        }
+        .btn {
+            background: #0078d7;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background: #005a9e;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ELEKTRON SOLIQ XIZMATLARI</h1>
+    <p>MY.SOLIQ.UZ - Soliq majburiyatlarini bajarishning ishonchli va qulay usuli</p>
+</header>
+
+<div class="container">
+    <h2>Jismoniy shaxslardan olinadigan daromad solig‘i va ijtimoiy soliq hisob-kitobi</h2>
+    
+    <form>
+        <div class="form-group">
+            <label for="soliq">Soliq</label>
+            <input type="text" id="soliq" name="soliq">
+        </div>
+
+        <div class="form-group">
+            <label for="hisobot">Hisobot turi</label>
+            <input type="text" id="hisobot" name="hisobot">
+        </div>
+
+        <div class="form-group">
+            <label for="yil">Yil</label>
+            <input type="number" id="yil" name="yil">
+        </div>
+
+        <div class="form-group">
+            <label for="davr">Davr</label>
+            <input type="text" id="davr" name="davr">
+        </div>
+
+        <div class="form-group">
+            <label for="tuman">Xo‘jalik tumani</label>
+            <input type="text" id="tuman" name="tuman">
+        </div>
+
+        <div class="form-group">
+            <label for="file">Faylni biriktirish</label>
+            <input type="file" id="file" name="file">
+        </div>
+
+        <button type="submit" class="btn">Yuborish</button>
+    </form>
+</div>
+
+</body>
+</html>
